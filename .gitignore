@@ -25,3 +25,12 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Playwright
+playwright-report/
+test-results/
+test-results-api/
+
+# Agent folders
+.gemini/
+.claude/
